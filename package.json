@@ -20,7 +20,10 @@
     "render:reel:tambora": "remotion render src/index.ts Tambora-Part1 designs/reels/tambora-part1.mp4 --codec=h264 --crf=21",
     "render:reel:tambora:cover": "remotion still src/index.ts Tambora-Part1-Cover designs/reels/tambora-part1-cover.png",
     "beat:promo": "python3 scripts/make-promo-beat.py",
-    "render:promo": "remotion render src/index.ts PagePromo designs/promo/al-asr-doc-page-promo.mp4 --codec=h264 --crf=20"
+    "render:promo": "remotion render src/index.ts PagePromo designs/promo/al-asr-doc-page-promo.mp4 --codec=h264 --crf=20",
+    "outlines:logos": "python3 scripts/make-word-outlines.py",
+    "sfx:logos": "python3 scripts/make-logo-reel-sfx.py",
+    "render:logos": "remotion render src/index.ts NameToLogo designs/logo-reel/al-asr-doc-name-to-logo.mp4 --codec=h264 --crf=18"
   },
   "repository": {
     "type": "git",

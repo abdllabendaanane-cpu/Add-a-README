@@ -110,3 +110,24 @@ npm run render   # تصدير الصور الثلاث إلى designs/
 
 - الموسيقى المؤقتة تُولَّد بالأمر `npm run beat:promo`، ويمكن استبدالها بأغنية في `public/audio/promo-beat.wav`.
 - للتصدير: `npm run render:promo`.
+
+### من اسم إلى شعار (Name to logo)
+
+ريلز طولي (29 ثانية) بأسلوب فيديوهات «خدع تصميم الشعارات»: مؤشر داخل برنامج تصميم يحوّل اسم الصفحة إلى خمسة شعارات، ثم يظهر الشعار الحقيقي:
+
+1. **asr** (Playfair Display): جوف حرف a يصبح كرة أرضية بحلقة مدار.
+2. **عصر** (Lalezar): جوف حرف ص يصبح عيناً تتحرك وترمش.
+3. **DOC** (Montserrat): حرف O يصبح بكرة فيلم تدور.
+4. **asr** (Anton): حرف s يذوب ويصبح ساعة رملية يسيل رملها.
+5. **Al.Asr_Doc**: النقطة تصبح الكرة الأرضية، والشرطة السفلية تصبح الكتاب، ثم يظهر الشعار بألوانه.
+
+| الملف | المحتوى |
+|---|---|
+| [`designs/logo-reel/al-asr-doc-name-to-logo.mp4`](designs/logo-reel/al-asr-doc-name-to-logo.mp4) | الفيديو مع الموسيقى والمؤثرات |
+| `src/logos/LogoReel.tsx` | المشاهد الخمسة والخاتمة |
+| `src/logos/words.json` | أشكال الحروف الحقيقية، مستخرجة من الخطوط في `assets/word-fonts/` بالأمر `npm run outlines:logos` |
+| `src/logos/cues.json` | أوقات النقرات والمؤثرات، يقرؤها الفيديو والصوت معاً |
+
+- الصوت يُولَّد بالأمر `npm run sfx:logos`.
+- للتصدير: `npm run render:logos`.
+- الخطوط المستعملة كلها برخصة SIL Open Font License.
