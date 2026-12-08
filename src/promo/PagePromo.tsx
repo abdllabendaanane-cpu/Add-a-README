@@ -626,6 +626,48 @@ const EndScene: React.FC = () => {
 	);
 };
 
+// The page's name at the top of the frame: logo + "Al.Asr_Doc" on a dark
+// translucent pill so it reads on the blue, white and black scenes alike,
+// with a light sweep every two seconds.
+const PageTag: React.FC<{until: number}> = ({until}) => {
+	const t = useT();
+	const show = easeOut(seg(t, 0, 0.3)) * (1 - seg(t, until - 0.15, until));
+	const sweep = ((t % 2) / 0.6) * 140 - 40;
+	return (
+		<AbsoluteFill style={{pointerEvents: 'none'}}>
+			<div style={{position: 'absolute', top: 70, left: 0, right: 0, display: 'flex', justifyContent: 'center', opacity: show, transform: `translateY(${lerp(-20, 0, show)}px)`}}>
+				<div
+					style={{
+						position: 'relative',
+						display: 'flex',
+						alignItems: 'center',
+						gap: 14,
+						padding: '10px 34px 10px 18px',
+						borderRadius: 60,
+						background: 'rgba(6,8,20,0.62)',
+						border: '2px solid rgba(246,213,142,0.55)',
+						boxShadow: '0 8px 30px rgba(0,0,0,0.45), 0 0 24px rgba(246,213,142,0.25)',
+						overflow: 'hidden',
+					}}
+				>
+					<GlobeEmblem size={82} />
+					<Wordmark fontSize={52} variant="asrdoc" />
+					<div
+						style={{
+							position: 'absolute',
+							top: 0,
+							bottom: 0,
+							left: `${sweep}%`,
+							width: '30%',
+							background: 'linear-gradient(100deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.22) 50%, rgba(255,255,255,0) 100%)',
+						}}
+					/>
+				</div>
+			</div>
+		</AbsoluteFill>
+	);
+};
+
 const f = (sec: number) => Math.round(sec * PROMO_FPS);
 const Scene: React.FC<{at: readonly [number, number]; children: React.ReactNode}> = ({at, children}) => (
 	<Sequence from={f(at[0])} durationInFrames={f(at[1]) - f(at[0])}>
@@ -653,6 +695,10 @@ export const PagePromo: React.FC<{audio?: boolean}> = ({audio = true}) => (
 		<Scene at={SCENES.end}>
 			<EndScene />
 		</Scene>
+		{/* page name on every scene until the end card, which shows it large */}
+		<Sequence from={f(0.25)} durationInFrames={f(SCENES.end[0]) - f(0.25)}>
+			<PageTag until={SCENES.end[0] - 0.25} />
+		</Sequence>
 		{audio ? <Audio src={staticFile('audio/promo-beat.wav')} /> : null}
 	</AbsoluteFill>
 );
