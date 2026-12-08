@@ -1,0 +1,34 @@
+{
+	"instagram": "al.asr_doc",
+	"verified": true,
+	"threads": "al.asr_doc",
+	"facebook": "Al.Asr.Doc",
+	"name": "Al.Asr_Doc",
+	"category": "صانع محتوى رقمي",
+	"bio": [
+		"كل حقيقة وراءها قصة… وكل قصة تخفي أسراراً.",
+		"🌍 اكتشف العالم من منظور مختلف.",
+		"🎬 Science | History | Psychology",
+		"📺 شاهد وثائقياتنا على YouTube"
+	],
+	"link": "youtube.com/channel/UCrtOXY8-f6R8hy3CN4S…",
+	"stats": [
+		{"value": "56", "label": "منشورات"},
+		{"value": "530", "label": "متابعون"},
+		{"value": "1043", "label": "يتابع"}
+	],
+	"posts": [
+		{"title": "عشت هذه اللحظة من قبل…", "tag": "Déjà vu", "tone": "amber"},
+		{"title": "ذاكرتك تكذب عليك!", "tag": "هل حدث ذلك فعلاً؟", "tone": "sepia"},
+		{"title": "أنت لا ترى العالم كما هو!", "tag": "دماغك يصنع الحقيقة", "tone": "amber"},
+		{"title": "الجمجمة التي غيّرت قصة البشر", "tag": "المغرب", "tone": "sepia"},
+		{"title": "أفريقيا كلها؟", "tag": "دولة أفريقيا الكبرى", "tone": "blue"},
+		{"title": "ماذا لو اتّحد المغرب العربي؟", "tag": "الجزء الثاني", "tone": "blue"},
+		{"title": "آخر إنسان على الأرض", "tag": "ماذا لو؟", "tone": "amber"},
+		{"title": "MH370", "tag": "الطائرة التي اختفت", "tone": "sky"},
+		{"title": "MH370", "tag": "اللغز الذي حيّر العالم", "tone": "sky"},
+		{"title": "الاتفاق السري", "tag": "سرّي للغاية", "tone": "red"},
+		{"title": "الثورة العربية الكبرى", "tag": "الوعد… والسر", "tone": "red"},
+		{"title": "سؤال واحد… بأربع لهجات", "tag": "لهجات عربية", "tone": "sepia"}
+	]
+}

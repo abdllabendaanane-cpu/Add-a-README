@@ -18,7 +18,9 @@
     "render:asrdoc": "npm run render:asrdoc:profile && npm run render:asrdoc:facebook && npm run render:asrdoc:youtube",
     "sfx:tambora": "python3 scripts/make-tambora-sfx.py",
     "render:reel:tambora": "remotion render src/index.ts Tambora-Part1 designs/reels/tambora-part1.mp4 --codec=h264 --crf=21",
-    "render:reel:tambora:cover": "remotion still src/index.ts Tambora-Part1-Cover designs/reels/tambora-part1-cover.png"
+    "render:reel:tambora:cover": "remotion still src/index.ts Tambora-Part1-Cover designs/reels/tambora-part1-cover.png",
+    "beat:promo": "python3 scripts/make-promo-beat.py",
+    "render:promo": "remotion render src/index.ts PagePromo designs/promo/al-asr-doc-page-promo.mp4 --codec=h264 --crf=20"
   },
   "repository": {
     "type": "git",

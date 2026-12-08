@@ -5,6 +5,7 @@ import {Profile} from './Profile';
 import {FacebookCover as V1FacebookCover, YouTubeBanner as V1YouTubeBanner} from './v1/Covers';
 import {Profile as V1Profile} from './v1/Profile';
 import {FPS as TAMBORA_FPS, TIMELINE as TAMBORA, TamboraCover, TamboraReel} from './reels/tambora/Reel';
+import {PROMO_DURATION, PROMO_FPS, PagePromo} from './promo/PagePromo';
 import './fonts';
 
 export const RemotionRoot: React.FC = () => {
@@ -43,6 +44,16 @@ export const RemotionRoot: React.FC = () => {
 					defaultProps={{audio: true}}
 				/>
 				<Still id="Tambora-Part1-Cover" component={TamboraCover} width={1080} height={1920} />
+				{/* Promo for the Instagram / Facebook page (3D phone, hologram, kinetic type). */}
+				<Composition
+					id="PagePromo"
+					component={PagePromo}
+					width={1080}
+					height={1920}
+					fps={PROMO_FPS}
+					durationInFrames={PROMO_DURATION}
+					defaultProps={{audio: true}}
+				/>
 			</Folder>
 
 			{/* First version: book, mountains and night sky. */}
